@@ -3,41 +3,20 @@ import React from 'react';
 export default function Hero() {
   return (
     <section id="top" className="hero-section">
-      <div className="hero-grid">
-        <div className="hero-copy">
-          <p className="eyebrow gsap-reveal">AI systems, strategy, and work that means something</p>
-          <h1 className="hero-title gsap-reveal">
-            I help people build things that actually matter.
-          </h1>
-          <p className="hero-text gsap-reveal">
-            I work with founders, executives, and technical leaders who need clear thinking on AI:
-            what to build, what not to build, and how to turn complexity into something useful,
-            human, and real.
-          </p>
-
-          <div className="hero-actions gsap-reveal">
-            <a className="button button-primary" href="#contact">
-              Start a conversation
-            </a>
-            <a className="button button-secondary" href="#consulting">
-              See consulting
-            </a>
-          </div>
+      <div className="hero-copy">
+        <p className="eyebrow">Independent artist & producer / Los Angeles</p>
+        <h1 className="hero-title">A KRAVITZ</h1>
+        <p className="hero-text">I make original music and produce. Listen here, or get in touch if you’d like to work on something together.</p>
+        <a className="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        <div className="hero-socials" aria-label="Social media">
+          <a href="https://www.instagram.com/akravitzmusic" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.tiktok.com/@akravitzmusic" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="https://www.youtube.com/@akravitzmusic" target="_blank" rel="noopener noreferrer">YouTube</a>
         </div>
-
-        <div className="hero-aside gsap-reveal">
-          <p className="hero-note">
-            Ex-Google. CTO-level operator. Also a musician.
-          </p>
-          <p className="hero-note">
-            I care about systems that work and lives that feel like they belong to the person
-            living them.
-          </p>
-          <div className="hero-pullquote">
-            <span>Not interested in AI theater.</span>
-            <span>Interested in what holds up in real life.</span>
-          </div>
-        </div>
+      </div>
+      <div className="featured-music">
+        <div className="player-heading"><h2>Listen</h2><a href="https://open.spotify.com/artist/42l1bkQwYGfGjIEj2LMGEn" target="_blank" rel="noopener noreferrer">Open Spotify <span aria-hidden="true">↗</span></a></div>
+        <iframe title="A KRAVITZ on Spotify" src="https://open.spotify.com/embed/artist/42l1bkQwYGfGjIEj2LMGEn?utm_source=generator" width="100%" height="352" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" />
       </div>
     </section>
   );
