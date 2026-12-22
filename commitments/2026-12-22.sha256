@@ -1,0 +1,5 @@
+SHA-256 commitment to a private research record (with a random nonce).
+
+0943318407d3ddd5e1ce6ab6b9726466cf58fc41c4e1c2203a3b52168f927160
+
+The underlying document and nonce are withheld. Verification requires hashing the original, unmodified document and comparing the digest above.
